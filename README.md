@@ -2,52 +2,52 @@
 
 Daily price tracking for products on OLX.ro as a proxy for economic indicators.
 
-![Overview](https://raw.githubusercontent.com/FlorinPopaCodes/aeron-miller-index/main/images/overview.png?v=20261216)
+![Overview](https://raw.githubusercontent.com/FlorinPopaCodes/aeron-miller-index/main/images/overview.png?v=20261217)
 
 ---
 
 ## 🪑 Herman Miller Aeron
 
-![Herman Miller Aeron Dashboard](https://raw.githubusercontent.com/FlorinPopaCodes/aeron-miller-index/main/images/aeron-miller_dashboard.png?v=20261216)
+![Herman Miller Aeron Dashboard](https://raw.githubusercontent.com/FlorinPopaCodes/aeron-miller-index/main/images/aeron-miller_dashboard.png?v=20261217)
 
 | Metric | Value |
 |--------|-------|
 | Listings | 33 |
-| Min | 585 RON |
-| Max | 8,375 RON |
+| Min | 470 RON |
+| Max | 9,070 RON |
 | Median | 4,390 RON |
-| Average | 4,507 RON |
-| Last Update | 2026-12-16 |
+| Average | 4,525 RON |
+| Last Update | 2026-12-17 |
 
 ---
 
 ## 🎧 Sony WH-1000XM5
 
-![Sony WH-1000XM5 Dashboard](https://raw.githubusercontent.com/FlorinPopaCodes/aeron-miller-index/main/images/sony-wh1000xm5_dashboard.png?v=20261216)
+![Sony WH-1000XM5 Dashboard](https://raw.githubusercontent.com/FlorinPopaCodes/aeron-miller-index/main/images/sony-wh1000xm5_dashboard.png?v=20261217)
 
 | Metric | Value |
 |--------|-------|
-| Listings | 44 |
-| Min | 275 RON |
+| Listings | 42 |
+| Min | 315 RON |
 | Max | 1,500 RON |
-| Median | 800 RON |
-| Average | 806 RON |
-| Last Update | 2026-12-16 |
+| Median | 825 RON |
+| Average | 824 RON |
+| Last Update | 2026-12-17 |
 
 ---
 
 ## 🪑 Dyson Supersonic
 
-![Dyson Supersonic Dashboard](https://raw.githubusercontent.com/FlorinPopaCodes/aeron-miller-index/main/images/dyson-supersonic_dashboard.png?v=20261216)
+![Dyson Supersonic Dashboard](https://raw.githubusercontent.com/FlorinPopaCodes/aeron-miller-index/main/images/dyson-supersonic_dashboard.png?v=20261217)
 
 | Metric | Value |
 |--------|-------|
-| Listings | 88 |
+| Listings | 87 |
 | Min | 50 RON |
-| Max | 2,299 RON |
-| Median | 1,149 RON |
-| Average | 1,104 RON |
-| Last Update | 2026-12-16 |
+| Max | 2,300 RON |
+| Median | 1,050 RON |
+| Average | 1,066 RON |
+| Last Update | 2026-12-17 |
 
 ---
 
